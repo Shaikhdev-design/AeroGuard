@@ -1,0 +1,43 @@
+{
+    "project": "AeroGuard",
+    "dataset": "NASA C-MAPSS FD001",
+    "feature_count": 172,
+    "validation_method": "Engine-wise split with simulated censoring",
+    "training_engines": 80,
+    "validation_engines": 20,
+    "pseudo_test_observations": 100,
+    "pseudo_cutoffs_per_engine": 5,
+    "engine_overlap": 0,
+    "validation_results": {
+        "Linear Regression": {
+            "MAE": 23.79970735466806,
+            "RMSE": 29.720446190155915,
+            "R2": 0.40101210843786805,
+            "NASA_score": 7458.741916506413,
+            "NASA_score_per_prediction": 74.58741916506413
+        },
+        "Random Forest": {
+            "MAE": 20.212841236171247,
+            "RMSE": 30.52119664941017,
+            "R2": 0.3683005378641466,
+            "NASA_score": 93159.49983676452,
+            "NASA_score_per_prediction": 931.5949983676452
+        },
+        "XGBoost": {
+            "MAE": 20.944181637763975,
+            "RMSE": 28.963692568924305,
+            "R2": 0.43112709239269875,
+            "NASA_score": 58592.17101482747,
+            "NASA_score_per_prediction": 585.9217101482748
+        }
+    },
+    "selected_model": "Linear Regression",
+    "selection_metric": "Pseudo-test NASA score",
+    "official_test_results": {
+        "MAE": 23.32999049499631,
+        "RMSE": 28.231160404877798,
+        "R2": 0.5384721476329539,
+        "NASA_score": 4651.75720101954,
+        "NASA_score_per_prediction": 46.5175720101954
+    }
+}
